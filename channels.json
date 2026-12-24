@@ -1,0 +1,42 @@
+{
+  "channels": [
+    {
+      "name": "CGTN 英语",
+      "group": "央视",
+      "logo": "",
+      "url": "http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8"
+    },
+    {
+      "name": "CGTN 纪录",
+      "group": "央视",
+      "logo": "",
+      "url": "https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8"
+    },
+    {
+      "name": "港台电视31",
+      "group": "港澳",
+      "logo": "",
+      "url": "https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8"
+    },
+    {
+      "group": "国际新闻",
+      "logo": "",
+      "name": "DW English",
+      "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8"
+    },
+    {
+      "group": "测试",
+      "logo": "",
+      "name": "Apple 测试流 BipBop",
+      "url": "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8"
+    },
+    {
+      "group": "测试",
+      "logo": "",
+      "name": "Mux 测试流",
+      "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+    }
+  ],
+  "epg_url": "",
+  "name": "小雪 IPTV"
+}
